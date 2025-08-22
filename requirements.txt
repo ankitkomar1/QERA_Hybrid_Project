@@ -1,0 +1,5 @@
+numpy
+pandas
+dimod
+dwave-ocean-sdk
+scikit-learn
